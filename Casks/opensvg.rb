@@ -7,11 +7,10 @@ cask "opensvg" do
   desc "Lightweight SVG editor, optimizer, and PNG/JPEG exporter"
   homepage "https://github.com/thestbar/opensvg"
 
-  depends_on macos: ">= :catalina"
+  depends_on macos: :catalina
   depends_on arch: :arm64
 
   app "OpenSVG.app"
-
   binary "#{appdir}/OpenSVG.app/Contents/MacOS/opensvg"
 
   zap trash: [
